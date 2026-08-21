@@ -1,11 +1,15 @@
-# Coding Pixel Internship – Week 5
+# Week 5 — Assignment 3
 
-This repository contains the work completed for Week 5 of the Coding Pixel Internship Program.
+## Indexing, Transactions & Query Plans
 
-## Assignments
+This assignment focuses on improving PostgreSQL query performance and maintaining data consistency using transactions and row locking.
 
-- Assignment 1: Schema & Seed
-- Assignment 2: SQL Queries
-- Assignment 3: Indexes, Transactions & Query Plans
+### Completed
 
-Each assignment is maintained in its own Git branch.
+* Created indexes for frequently queried columns.
+* Added a composite `(project_id, status)` index.
+* Implemented a multi-statement transaction.
+* Demonstrated `ROLLBACK`.
+* Used `EXPLAIN ANALYZE` to compare query plans.
+* Performed a 20,000-row performance test.
+* Demonstrated concurrent updates using `FOR UPDATE`.
